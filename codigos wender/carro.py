@@ -1,0 +1,2 @@
+input ("manga")
+#print ("manga")
